@@ -1,0 +1,13 @@
+<root>
+  <user id="42">
+    <name>Alice</name>
+  </user>
+  <items>
+    <item>
+      <title>first item</title>
+    </item>
+    <item>
+      <title>Second Item</title>
+    </item>
+  </items>
+</root>

@@ -1,0 +1,15 @@
+mappings:
+  - name: user id
+    json: user.id
+    xpath: /root/user/@id
+    type: int
+
+  - name: user name trimmed
+    json: user.name
+    xpath: /root/user/name
+    strip: true
+
+  - name: first item title case-insensitive
+    json: items[0].title
+    xpath: /root/items/item[1]/title
+    case_insensitive: true
