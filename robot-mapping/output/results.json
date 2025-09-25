@@ -1,0 +1,29 @@
+[
+  {
+    "name": "user id",
+    "json_path": "user.id",
+    "xpath": "/root/user/@id",
+    "json_value": 42,
+    "xml_value": "42",
+    "passed": true,
+    "message": "equal"
+  },
+  {
+    "name": "user name trimmed",
+    "json_path": "user.name",
+    "xpath": "/root/user/name",
+    "json_value": " Alice ",
+    "xml_value": "Alice",
+    "passed": true,
+    "message": "equal"
+  },
+  {
+    "name": "first item title case-insensitive",
+    "json_path": "items[0].title",
+    "xpath": "/root/items/item[1]/title",
+    "json_value": "First Item",
+    "xml_value": "first item",
+    "passed": true,
+    "message": "equal"
+  }
+]

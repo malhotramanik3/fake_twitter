@@ -1,0 +1,10 @@
+{
+  "user": {
+    "id": 42,
+    "name": " Alice "
+  },
+  "items": [
+    {"title": "First Item"},
+    {"title": "Second Item"}
+  ]
+}

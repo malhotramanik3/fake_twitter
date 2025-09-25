@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.3 on linux)" generated="2025-09-25T01:44:03.613085" rpa="false" schemaversion="5">
+<suite id="s1" name="Compare Mappings" source="/workspace/robot-mapping/tests/compare_mappings.robot">
+<test id="s1-t1" name="Compare JSON And XML Using Mapping" line="5">
+<kw name="Compare Json To Xml Using Mapping" owner="MappingLibrary">
+<msg time="2025-09-25T01:44:03.668580" level="INFO">[PASS] user id: JSON(user.id)='42' vs XML(/root/user/@id)='42' -&gt; equal</msg>
+<msg time="2025-09-25T01:44:03.668676" level="INFO">[PASS] user name trimmed: JSON(user.name)=' Alice ' vs XML(/root/user/name)='Alice' -&gt; equal</msg>
+<msg time="2025-09-25T01:44:03.668714" level="INFO">[PASS] first item title case-insensitive: JSON(items[0].title)='First Item' vs XML(/root/items/item[1]/title)='first item' -&gt; equal</msg>
+<msg time="2025-09-25T01:44:03.668921" level="INFO">${results} = [{'name': 'user id', 'json_path': 'user.id', 'xpath': '/root/user/@id', 'json_value': 42, 'xml_value': '42', 'passed': True, 'message': 'equal'}, {'name': 'user name trimmed', 'json_path': 'user.name'...</msg>
+<var>${results}</var>
+<arg>/workspace/robot-mapping/tests/../data/example.json</arg>
+<arg>/workspace/robot-mapping/tests/../data/example.xml</arg>
+<arg>/workspace/robot-mapping/tests/../data/mapping.yaml</arg>
+<doc>Compare JSON to XML using YAML mapping rules.</doc>
+<status status="PASS" start="2025-09-25T01:44:03.665714" elapsed="0.003245"/>
+</kw>
+<kw name="Should All Mappings Pass" owner="MappingLibrary">
+<doc>Assert that the last comparison results contain only passes.</doc>
+<status status="PASS" start="2025-09-25T01:44:03.669187" elapsed="0.000161"/>
+</kw>
+<kw name="Save Results As Json" owner="MappingLibrary">
+<msg time="2025-09-25T01:44:03.670097" level="INFO">Saved results to /workspace/robot-mapping/output/results.json</msg>
+<arg>${OUTPUT DIR}/results.json</arg>
+<doc>Save the last comparison results to a JSON file.</doc>
+<status status="PASS" start="2025-09-25T01:44:03.669461" elapsed="0.000758"/>
+</kw>
+<status status="PASS" start="2025-09-25T01:44:03.664670" elapsed="0.005717"/>
+</test>
+<status status="PASS" start="2025-09-25T01:44:03.614613" elapsed="0.056312"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Compare Mappings" id="s1" pass="1" fail="0" skip="0">Compare Mappings</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
